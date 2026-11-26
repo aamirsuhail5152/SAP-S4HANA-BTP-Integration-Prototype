@@ -1,0 +1,33 @@
+{
+  "args": {},
+  "data": {
+    "vendorName": "ABC Components Pvt Ltd",
+    "country": "IN",
+    "taxIdentifier": "TEST-TAX-1001",
+    "email": "vendor@example.test",
+    "contactPerson": "Rahul Sharma"
+  },
+  "files": {},
+  "form": {},
+  "headers": {
+    "host": "postman-echo.com",
+    "user-agent": "AHC/2.1",
+    "accept": "*/*",
+    "tracestate": "37f3cb52-470d2efc@dt=fw4;2;c203ecbf;df;b;0;0;120;a6ef;2h01;3hc203ecbf;4hdf;5h01;8h0101",
+    "x-dynatrace": "FW4;1192046332;2;-1039930177;223;11;938724178;288;a6ef;2h01;3hc203ecbf;4hdf;5h01;8h0101",
+    "content-type": "application/json",
+    "accept-encoding": "gzip, br",
+    "sap-passport": "2A54482A0300E600004350495F3432666331623137747269616C000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004D657373616765526563657074696F6E00000000000000000000000000000000000000000000000000004350495F3432666331623137747269616C00000000000000000000000000000035414233334639314432304234314635414244333046303346433142444344416E2F6100165AB33F91D20B41F5ABD30F03FC1BDCDAA7B44E86B8844FC4840518B772C7B01C00000001000000002A54482A",
+    "traceparent": "00-5ab33f91d20b41f5abd30f03fc1bdcda-23b15631ca43ffd9-01",
+    "x-forwarded-proto": "https",
+    "content-length": "174"
+  },
+  "json": {
+    "vendorName": "ABC Components Pvt Ltd",
+    "country": "IN",
+    "taxIdentifier": "TEST-TAX-1001",
+    "email": "vendor@example.test",
+    "contactPerson": "Rahul Sharma"
+  },
+  "url": "https://postman-echo.com/post"
+}
